@@ -11,8 +11,8 @@ done
 exec > >(tee -a sysinfo.log)
 
 # gathering the info that was processed to stay intact to decide mode
-read _ total used free _ _ _ < <(free -m | grep "Mem:")
-read _ d_total d_used d_free d_perc _ < <(df -h / | tail -n 1)
+read -r total used free _ _ _ < <(free -m | grep "Mem:")
+read -r d_total d_used d_free d_perc _ < <(df -h / | tail -n 1)
 d_num=${d_perc%\%} 
 Total_Proc=$(ps -e | wc -l)
 
@@ -36,7 +36,7 @@ else
 
     #Memory Usage
     echo -e "\n----------Memory Usage----------"
-    read _ total used free _ _ _ < <(free -m | grep "Mem:")
+    read -r total used free _ _ _ < <(free -m | grep "Mem:")
 
     echo "Total Memory: ${total} MB"
     echo "Used Memory:  ${used} MB"
@@ -44,7 +44,7 @@ else
 
     #Disk Space
     echo -e "\n------------------ Disk Space ---------------"
-    read _ d_total d_used d_free d_perc _ < <(df -h / | tail -n 1)
+    read -r d_total d_used d_free d_perc _ < <(df -h / | tail -n 1)
 
     d_num=${d_perc%\%}
     if [ "$d_num" -ge 80 ]; then
