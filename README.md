@@ -34,7 +34,7 @@ Process and print the top 5 memory consuming processes that are running at that 
 
 ## ⚙ Installation & Setup
 
-git clone https://github.com/Palvett/System_info_dashboard_script.git
+git clone <https://github.com/Palvett/System_info_dashboard_script.git
 
 ## How to run the script in bash
 
