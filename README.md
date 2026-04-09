@@ -31,4 +31,7 @@ Real-time logging which automatically sends the info to sysinfo.log.
 
  git clone https://github.com/Palvett/System_info_dashboard_script.git
 
- 
+ ## How to run the script in bash
+ ./sysinfo.sh for verbose mode
+ ./sysinfo.sh --compact for contact or one line mode.
+
