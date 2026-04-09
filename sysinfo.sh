@@ -29,8 +29,10 @@ else
     echo "Date/Time:    $(date)"
 
     # uptime
+    uptime_string=$(uptime -p)
     echo -e "\n----------Uptime----------------"
-    printf "%-20s : %s \n" "$(uptime -p)"
+   
+    echo "$uptime_string"
 
     #Memory Usage
     echo -e "\n----------Memory Usage----------"

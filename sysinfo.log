@@ -31,3 +31,98 @@ Total Processes: 423
   404.99       |  /snap/firefox/8054/usr/lib/firefox/firefox
   358.11       |  /usr/bin/gnome-shell
 =================================================
+
+========SYSTEM IDENTITY=========
+current_user: palvett-blaise
+Hostname:     palvett-blaise-ASUS-TUF
+Date/Time:    Thu 09 Apr 2026 12:54:17 PM WAT
+
+----------Uptime----------------
+
+----------Memory Usage----------
+Total Memory: 15607 MB
+Used Memory:  5323 MB
+Free Memory:  6784 MB
+
+------------------ Disk Space ---------------
+Total Disk:  105G
+Used Disk:   30G (30%)
+Free Disk:   70G
+
+----------Processes-------------
+Total Processes: 434
+
+     Top 5 Memory Consumers
+--------------------------------
+  Mem (MB) |  Process Name  
+--------------------------------
+  737.08       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  420.98       |  /snap/code/232/usr/share/code/code
+  389.26       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  361.02       |  /usr/bin/gnome-shell
+  355.49       |  /snap/firefox/8054/usr/lib/firefox/firefox
+=================================================
+
+========SYSTEM IDENTITY=========
+current_user: palvett-blaise
+Hostname:     palvett-blaise-ASUS-TUF
+Date/Time:    Thu 09 Apr 2026 12:55:33 PM WAT
+
+----------Uptime----------------
+up 1 hour, 38 minutes
+
+----------Memory Usage----------
+Total Memory: 15607 MB
+Used Memory:  5356 MB
+Free Memory:  6751 MB
+
+------------------ Disk Space ---------------
+Total Disk:  105G
+Used Disk:   30G (30%)
+Free Disk:   70G
+
+----------Processes-------------
+Total Processes: 436
+
+     Top 5 Memory Consumers
+--------------------------------
+  Mem (MB) |  Process Name  
+--------------------------------
+  740.50       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  447.48       |  /snap/code/232/usr/share/code/code
+  389.38       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  361.13       |  /usr/bin/gnome-shell
+  355.49       |  /snap/firefox/8054/usr/lib/firefox/firefox
+=================================================
+
+========SYSTEM IDENTITY=========
+current_user: palvett-blaise
+Hostname:     palvett-blaise-ASUS-TUF
+Date/Time:    Thu 09 Apr 2026 12:57:05 PM WAT
+
+----------Uptime----------------
+up 1 hour, 39 minutes
+
+----------Memory Usage----------
+Total Memory: 15607 MB
+Used Memory:  5347 MB
+Free Memory:  6761 MB
+
+------------------ Disk Space ---------------
+Total Disk:  105G
+Used Disk:   30G (30%)
+Free Disk:   70G
+
+----------Processes-------------
+Total Processes: 434
+
+     Top 5 Memory Consumers
+--------------------------------
+  Mem (MB) |  Process Name  
+--------------------------------
+  704.93       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  450.11       |  /snap/code/232/usr/share/code/code
+  389.39       |  /snap/firefox/8054/usr/lib/firefox/firefox
+  361.06       |  /usr/bin/gnome-shell
+  355.48       |  /snap/firefox/8054/usr/lib/firefox/firefox
+=================================================
