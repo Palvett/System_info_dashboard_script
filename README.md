@@ -25,7 +25,7 @@ sysinfo.sh
 
 Real-time logging which automatically sends the info to sysinfo.log.
 Two display modes; verbose for detailed system info and compact for one line info.
-Highlights high disk warning message in red for usage over 80%.
+Highlights or signals high disk warning message in red for usage over 80%.
 Process and print the top 5 memory consuming processes that are running at that moment.
 
 ## 📷 Screenshots
